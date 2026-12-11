@@ -1,0 +1,206 @@
+INFO:    Downloading oras image
+[INFO] Copying local file /home/runner/.cache/dandi-validations/images/dandi-validation_d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2.sif to /home/runner/work/000013/000013/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/code/envs/dandi-validation/image 
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 2)
+  save (ok: 1)
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+containers_add(ok): /home/runner/work/000013/000013/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/code/envs/dandi-validation/image (file)
+action summary:
+  add (ok: 2)
+  containers_add (ok: 1)
+  save (ok: 1)
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+INFO:    Cleaning up image...
+2026-12-11T01:36:17+0000 [INFO    ] con-duct: python-dotenv not installed, skipping .env file loading
+2026-12-11T01:36:17+0000 [INFO    ] con-duct: duct 0.23.0 is executing "datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0: dandi validate (streaming) of Dandiset 000013 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/000013 --output ./derivatives bash './code/run.sh' '.' '000013' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/000013/draft/dandiset.yaml?versionId=gc7IlX4X2VNLTcCf.D62h7bEoraKDUPq'"...
+2026-12-11T01:36:17+0000 [INFO    ] con-duct: Log files will be written to ./logs/duct_
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.2.0",
+    "bids-validator-deno": "3.0.2"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 000013 from its S3 manifest ===
+fromkey(ok): /home/runner/work/000013/000013/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000013/sub-anm106211/sub-anm106211_ses-20100925_behavior+icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000013/000013/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000013/sub-anm106213/sub-anm106213_ses-20100822_behavior+icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000013/000013/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000013/sub-anm101105/sub-anm101105_ses-20100619_behavior+icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000013/000013/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000013/sub-anm101105/sub-anm101105_ses-20100621_behavior+icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000013/000013/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000013/sub-anm106213/sub-anm106213_ses-20101214_behavior+icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000013/000013/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000013/sub-anm106213/sub-anm106213_ses-20101215_obj-1copi4i_behavior+icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000013/000013/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000013/sub-anm131970/sub-anm131970_ses-20110511_behavior+icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000013/000013/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000013/sub-anm106213/sub-anm106213_ses-20101215_obj-1ykz3wz_behavior+icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000013/000013/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000013/sub-anm101105/sub-anm101105_ses-20100620_behavior+icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000013/000013/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000013/sub-anm134333/sub-anm134333_ses-20110601_behavior+icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000013/000013/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000013/sub-anm134333/sub-anm134333_ses-20110606_behavior+icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000013/000013/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000013/sub-anm17702/sub-anm17702_ses-20100430_behavior+icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000013/000013/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000013/sub-anm134333/sub-anm134333_ses-20110607_behavior+icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000013/000013/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000013/sub-anm211295/sub-anm211295_ses-20131015_behavior+icephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000013/000013/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000013/sub-anm17702/sub-anm17702_ses-20100507_behavior+icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000013/000013/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000013/sub-anm215592/sub-anm215592_ses-20131015_obj-odx8px_behavior+icephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000013/000013/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000013/sub-anm217330/sub-anm217330_ses-20131126_behavior+icephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000013/000013/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000013/sub-anm215592/sub-anm215592_ses-20131023_behavior+icephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000013/000013/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000013/sub-anm215592/sub-anm215592_ses-20131017_behavior+icephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000013/000013/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000013/sub-anm226694/sub-anm226694_ses-20140222_obj-1noi7y3_behavior+icephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000013/000013/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000013/sub-anm226694/sub-anm226694_ses-20140222_obj-cj20ns_behavior+icephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000013/000013/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000013/sub-anm226692/sub-anm226692_ses-20140224_behavior+icephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000013/000013/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000013/sub-anm226694/sub-anm226694_ses-20140225_behavior+icephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000013/000013/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000013/sub-anm226695/sub-anm226695_ses-20140224_obj-y42tpg_behavior+icephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000013/000013/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000013/sub-anm226695/sub-anm226695_ses-20140225_behavior+icephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000013/000013/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000013/sub-anm226695/sub-anm226695_ses-20140224_obj-1d0uka0_behavior+icephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000013/000013/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000013/sub-anm234230/sub-anm234230_ses-20140119_behavior+icephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000013/000013/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000013/sub-anm215592/sub-anm215592_ses-20131015_obj-8s1awh_behavior+icephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000013/000013/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000013/sub-anm234231/sub-anm234231_ses-20140126_behavior+icephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000013/000013/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000013/sub-anm234232/sub-anm234232_ses-20140108_behavior+icephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000013/000013/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000013/sub-anm244024/sub-anm244024_ses-20141111_behavior+icephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000013/000013/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000013/sub-anm244024/sub-anm244024_ses-20141112_obj-1otlhm2_behavior+icephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000013/000013/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000013/sub-anm244024/sub-anm244024_ses-20141112_obj-jyoa6b_behavior+icephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000013/000013/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000013/sub-anm244025/sub-anm244025_ses-20141026_obj-gspsia_behavior+icephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000013/000013/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000013/sub-anm244028/sub-anm244028_ses-20141021_obj-15ygrjz_behavior+icephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000013/000013/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000013/sub-anm244028/sub-anm244028_ses-20141021_obj-1a5sqoc_behavior+icephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000013/000013/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000013/sub-anm244028/sub-anm244028_ses-20141022_behavior+icephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000013/000013/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000013/sub-anm244024/sub-anm244024_ses-20141112_obj-8tj80c_behavior+icephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000013/000013/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000013/sub-anm244025/sub-anm244025_ses-20141026_obj-1q7bmz0_behavior+icephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000013/000013/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000013/sub-anm266945/sub-anm266945_ses-20141221_behavior+icephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000013/000013/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000013/sub-anm266945/sub-anm266945_ses-20141222_obj-14qffnp_behavior+icephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000013/000013/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000013/sub-jf35892/sub-jf35892_ses-20100219_behavior+icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000013/000013/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000013/sub-anm266945/sub-anm266945_ses-20141222_obj-1574tgg_behavior+icephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000013/000013/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000013/sub-anm266951/sub-anm266951_ses-20141201_obj-1i6vt6d_behavior+icephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000013/000013/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000013/sub-anm266951/sub-anm266951_ses-20141201_obj-10p0o3z_behavior+icephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000013/000013/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000013/sub-jf35892/sub-jf35892_ses-20100308_behavior+icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000013/000013/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000013/sub-jf35892/sub-jf35892_ses-20100310_behavior+icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000013/000013/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000013/sub-jf35892/sub-jf35892_ses-20100311_behavior+icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000013/000013/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000013/sub-jf42400/sub-jf42400_ses-20100613_behavior+icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000013/000013/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000013/sub-jf42400/sub-jf42400_ses-20100612_behavior+icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000013/000013/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000013/sub-jf42400/sub-jf42400_ses-20100615_behavior+icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000013/000013/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000013/sub-jf37166/sub-jf37166_ses-20100304_behavior+icephys.nwb (file) [registered URL]
+action summary:
+  fromkey (ok: 52)
+Registered 52 of 52 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 000013 (--missing-file-content=stream, -J 8) ===
+2026-12-11 01:36:23,411 [    INFO] Validating 52 files
+2026-12-11 01:36:37,819 [    INFO] [1/52] sub-anm244028/sub-anm244028_ses-20141022_behavior+icephys+ogen.nwb: 4 issues
+2026-12-11 01:36:37,820 [    INFO] [2/52] sub-anm244028/sub-anm244028_ses-20141021_obj-15ygrjz_behavior+icephys+ogen.nwb: 4 issues
+2026-12-11 01:36:38,814 [    INFO] [3/52] sub-anm244028/sub-anm244028_ses-20141021_obj-1a5sqoc_behavior+icephys+ogen.nwb: 4 issues
+2026-12-11 01:36:39,692 [    INFO] [4/52] sub-anm17702/sub-anm17702_ses-20100430_behavior+icephys.nwb: 3 issues
+2026-12-11 01:36:41,068 [    INFO] [5/52] sub-anm234230/sub-anm234230_ses-20140119_behavior+icephys+ogen.nwb: 4 issues
+2026-12-11 01:36:41,512 [    INFO] [6/52] sub-anm217330/sub-anm217330_ses-20131126_behavior+icephys+ogen.nwb: 4 issues
+2026-12-11 01:36:42,719 [    INFO] [7/52] sub-anm106211/sub-anm106211_ses-20100925_behavior+icephys.nwb: 3 issues
+2026-12-11 01:36:43,583 [    INFO] [8/52] sub-anm17702/sub-anm17702_ses-20100507_behavior+icephys.nwb: 3 issues
+2026-12-11 01:36:47,992 [    INFO] [9/52] sub-jf35892/sub-jf35892_ses-20100219_behavior+icephys.nwb: 3 issues
+2026-12-11 01:36:48,119 [    INFO] [10/52] sub-jf35892/sub-jf35892_ses-20100311_behavior+icephys.nwb: 3 issues
+2026-12-11 01:36:49,168 [    INFO] [11/52] sub-jf35892/sub-jf35892_ses-20100310_behavior+icephys.nwb: 3 issues
+2026-12-11 01:36:49,258 [    INFO] [12/52] sub-jf35892/sub-jf35892_ses-20100308_behavior+icephys.nwb: 3 issues
+2026-12-11 01:36:51,748 [    INFO] [13/52] sub-anm226694/sub-anm226694_ses-20140222_obj-cj20ns_behavior+icephys+ogen.nwb: 4 issues
+2026-12-11 01:36:52,587 [    INFO] [14/52] sub-anm101105/sub-anm101105_ses-20100621_behavior+icephys.nwb: 3 issues
+2026-12-11 01:36:53,507 [    INFO] [15/52] sub-anm226694/sub-anm226694_ses-20140222_obj-1noi7y3_behavior+icephys+ogen.nwb: 4 issues
+2026-12-11 01:36:54,057 [    INFO] [16/52] sub-anm226694/sub-anm226694_ses-20140225_behavior+icephys+ogen.nwb: 4 issues
+2026-12-11 01:36:57,923 [    INFO] [17/52] sub-jf42400/sub-jf42400_ses-20100613_behavior+icephys.nwb: 3 issues
+2026-12-11 01:36:58,864 [    INFO] [18/52] sub-jf42400/sub-jf42400_ses-20100612_behavior+icephys.nwb: 3 issues
+2026-12-11 01:36:59,188 [    INFO] [19/52] sub-anm101105/sub-anm101105_ses-20100620_behavior+icephys.nwb: 3 issues
+2026-12-11 01:36:59,265 [    INFO] [20/52] sub-anm101105/sub-anm101105_ses-20100619_behavior+icephys.nwb: 3 issues
+2026-12-11 01:37:00,971 [    INFO] [21/52] sub-jf42400/sub-jf42400_ses-20100615_behavior+icephys.nwb: 3 issues
+2026-12-11 01:37:01,054 [    INFO] [22/52] sub-anm266951/sub-anm266951_ses-20141201_obj-1i6vt6d_behavior+icephys+ogen.nwb: 4 issues
+2026-12-11 01:37:01,271 [    INFO] [23/52] sub-anm266951/sub-anm266951_ses-20141201_obj-10p0o3z_behavior+icephys+ogen.nwb: 4 issues
+2026-12-11 01:37:04,234 [    INFO] [24/52] sub-anm244024/sub-anm244024_ses-20141112_obj-8tj80c_behavior+icephys+ogen.nwb: 4 issues
+2026-12-11 01:37:04,809 [    INFO] [25/52] sub-anm244024/sub-anm244024_ses-20141112_obj-1otlhm2_behavior+icephys+ogen.nwb: 4 issues
+2026-12-11 01:37:05,936 [    INFO] [26/52] sub-anm244024/sub-anm244024_ses-20141112_obj-jyoa6b_behavior+icephys+ogen.nwb: 4 issues
+2026-12-11 01:37:06,483 [    INFO] [27/52] sub-anm244024/sub-anm244024_ses-20141111_behavior+icephys+ogen.nwb: 4 issues
+2026-12-11 01:37:08,316 [    INFO] [28/52] sub-anm234232/sub-anm234232_ses-20140108_behavior+icephys+ogen.nwb: 4 issues
+2026-12-11 01:37:09,242 [    INFO] [29/52] sub-anm226695/sub-anm226695_ses-20140224_obj-1d0uka0_behavior+icephys+ogen.nwb: 4 issues
+2026-12-11 01:37:10,407 [    INFO] [30/52] sub-anm226695/sub-anm226695_ses-20140224_obj-y42tpg_behavior+icephys+ogen.nwb: 4 issues
+2026-12-11 01:37:11,388 [    INFO] [31/52] sub-anm226695/sub-anm226695_ses-20140225_behavior+icephys+ogen.nwb: 4 issues
+2026-12-11 01:37:14,462 [    INFO] [32/52] sub-anm234231/sub-anm234231_ses-20140126_behavior+icephys+ogen.nwb: 4 issues
+2026-12-11 01:37:14,822 [    INFO] [33/52] sub-jf37166/sub-jf37166_ses-20100304_behavior+icephys.nwb: 3 issues
+2026-12-11 01:37:14,840 [    INFO] [34/52] sub-anm215592/sub-anm215592_ses-20131015_obj-8s1awh_behavior+icephys+ogen.nwb: 4 issues
+2026-12-11 01:37:20,191 [    INFO] [35/52] sub-anm134333/sub-anm134333_ses-20110601_behavior+icephys.nwb: 3 issues
+2026-12-11 01:37:21,054 [    INFO] [36/52] sub-anm226692/sub-anm226692_ses-20140224_behavior+icephys+ogen.nwb: 4 issues
+2026-12-11 01:37:21,135 [    INFO] [37/52] sub-anm215592/sub-anm215592_ses-20131015_obj-odx8px_behavior+icephys+ogen.nwb: 4 issues
+2026-12-11 01:37:21,556 [    INFO] [38/52] sub-anm215592/sub-anm215592_ses-20131017_behavior+icephys+ogen.nwb: 4 issues
+2026-12-11 01:37:22,505 [    INFO] [39/52] sub-anm215592/sub-anm215592_ses-20131023_behavior+icephys+ogen.nwb: 4 issues
+2026-12-11 01:37:23,926 [    INFO] [40/52] sub-anm134333/sub-anm134333_ses-20110606_behavior+icephys.nwb: 3 issues
+2026-12-11 01:37:29,093 [    INFO] [41/52] sub-anm266945/sub-anm266945_ses-20141221_behavior+icephys+ogen.nwb: 4 issues
+2026-12-11 01:37:29,109 [    INFO] [42/52] sub-anm266945/sub-anm266945_ses-20141222_obj-1574tgg_behavior+icephys+ogen.nwb: 4 issues
+2026-12-11 01:37:30,432 [    INFO] [43/52] sub-anm244025/sub-anm244025_ses-20141026_obj-gspsia_behavior+icephys+ogen.nwb: 4 issues
+2026-12-11 01:37:30,575 [    INFO] [44/52] sub-anm266945/sub-anm266945_ses-20141222_obj-14qffnp_behavior+icephys+ogen.nwb: 4 issues
+2026-12-11 01:37:30,774 [    INFO] [45/52] sub-anm244025/sub-anm244025_ses-20141026_obj-1q7bmz0_behavior+icephys+ogen.nwb: 4 issues
+2026-12-11 01:37:33,716 [    INFO] [46/52] sub-anm106213/sub-anm106213_ses-20101215_obj-1ykz3wz_behavior+icephys.nwb: 3 issues
+2026-12-11 01:37:34,473 [    INFO] [47/52] sub-anm106213/sub-anm106213_ses-20101215_obj-1copi4i_behavior+icephys.nwb: 3 issues
+2026-12-11 01:37:37,235 [    INFO] [48/52] sub-anm106213/sub-anm106213_ses-20100822_behavior+icephys.nwb: 3 issues
+2026-12-11 01:37:37,639 [    INFO] [49/52] sub-anm134333/sub-anm134333_ses-20110607_behavior+icephys.nwb: 3 issues
+2026-12-11 01:37:46,507 [    INFO] [50/52] sub-anm131970/sub-anm131970_ses-20110511_behavior+icephys.nwb: 3 issues
+2026-12-11 01:37:47,198 [    INFO] [51/52] sub-anm106213/sub-anm106213_ses-20101214_behavior+icephys.nwb: 3 issues
+2026-12-11 01:38:03,913 [    INFO] [52/52] sub-anm211295/sub-anm211295_ses-20131015_behavior+icephys+ogen.nwb: 4 issues
+2026-12-11 01:38:05,044 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 238
+By severity:
+  ERROR: 104
+  WARNING: 82
+  INFO: 52
+By validator:
+  nwbinspector: 186
+  dandi: 52
+By standard:
+  N/A: 186
+  DANDI-LAYOUT: 52
+2026-12-11 01:38:05,045 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.11-01.36.21Z-4087.log
+dandi validate exited with 1
+=== Summarizing results ===
+2026-12-11 01:38:05,660 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.11-01.38.05Z-17112.log
+=== Writing results ===
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
+run(ok): /home/runner/work/000013/000013/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/000013/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 3)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
+2026-12-11T01:38:06+0000 [INFO    ] con-duct: Summary:
+Exit Code: 0
+Command: datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0: dandi validate (streaming) of Dandiset 000013 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/000013 --output ./derivatives bash './code/run.sh' '.' '000013' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/000013/draft/dandiset.yaml?versionId=gc7IlX4X2VNLTcCf.D62h7bEoraKDUPq'
+Log files location: ./logs/duct_
+Wall Clock Time: 109.174 sec
+Memory Peak Usage (RSS): 3.6 GB
+Memory Average Usage (RSS): 2.7 GB
+Virtual Memory Peak Usage (VSZ): 1.1 TB
+Virtual Memory Average Usage (VSZ): 30.2 GB
+Memory Peak Percentage: 21.50%
+Memory Average Percentage: 15.92%
+CPU Peak Usage: 491.10%
+Average CPU Usage: 149.13%
+
