@@ -1,0 +1,85 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-20 12:46:03,165 [    INFO] Validating 52 files
+2026-12-20 12:46:15,857 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-20 12:46:16,206 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-20 12:46:17,171 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-20 12:46:17,854 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-20 12:46:17,947 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-20 12:46:18,264 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-20 12:46:18,741 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-20 12:46:18,950 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-20 12:46:19,343 [    INFO] [1/52] sub-anm244028/sub-anm244028_ses-20141022_behavior+icephys+ogen.nwb: 4 issues
+2026-12-20 12:46:20,188 [    INFO] [2/52] sub-anm244028/sub-anm244028_ses-20141021_obj-1a5sqoc_behavior+icephys+ogen.nwb: 4 issues
+2026-12-20 12:46:20,993 [    INFO] [3/52] sub-anm244028/sub-anm244028_ses-20141021_obj-15ygrjz_behavior+icephys+ogen.nwb: 4 issues
+2026-12-20 12:46:22,677 [    INFO] [4/52] sub-anm215592/sub-anm215592_ses-20131015_obj-8s1awh_behavior+icephys+ogen.nwb: 4 issues
+2026-12-20 12:46:22,827 [    INFO] [5/52] sub-anm234230/sub-anm234230_ses-20140119_behavior+icephys+ogen.nwb: 4 issues
+2026-12-20 12:46:24,118 [    INFO] [6/52] sub-anm215592/sub-anm215592_ses-20131015_obj-odx8px_behavior+icephys+ogen.nwb: 4 issues
+2026-12-20 12:46:26,573 [    INFO] [7/52] sub-anm215592/sub-anm215592_ses-20131017_behavior+icephys+ogen.nwb: 4 issues
+2026-12-20 12:46:27,581 [    INFO] [8/52] sub-anm215592/sub-anm215592_ses-20131023_behavior+icephys+ogen.nwb: 4 issues
+2026-12-20 12:46:28,081 [    INFO] [9/52] sub-anm131970/sub-anm131970_ses-20110511_behavior+icephys.nwb: 3 issues
+2026-12-20 12:46:29,393 [    INFO] [10/52] sub-anm101105/sub-anm101105_ses-20100621_behavior+icephys.nwb: 3 issues
+2026-12-20 12:46:29,982 [    INFO] [11/52] sub-anm101105/sub-anm101105_ses-20100620_behavior+icephys.nwb: 3 issues
+2026-12-20 12:46:30,111 [    INFO] [12/52] sub-anm266945/sub-anm266945_ses-20141222_obj-1574tgg_behavior+icephys+ogen.nwb: 4 issues
+2026-12-20 12:46:32,210 [    INFO] [13/52] sub-anm101105/sub-anm101105_ses-20100619_behavior+icephys.nwb: 3 issues
+2026-12-20 12:46:35,160 [    INFO] [14/52] sub-anm266945/sub-anm266945_ses-20141221_behavior+icephys+ogen.nwb: 4 issues
+2026-12-20 12:46:35,748 [    INFO] [15/52] sub-anm266945/sub-anm266945_ses-20141222_obj-14qffnp_behavior+icephys+ogen.nwb: 4 issues
+2026-12-20 12:46:35,952 [    INFO] [16/52] sub-jf37166/sub-jf37166_ses-20100304_behavior+icephys.nwb: 3 issues
+2026-12-20 12:46:37,414 [    INFO] [17/52] sub-jf35892/sub-jf35892_ses-20100311_behavior+icephys.nwb: 3 issues
+2026-12-20 12:46:38,699 [    INFO] [18/52] sub-jf35892/sub-jf35892_ses-20100219_behavior+icephys.nwb: 3 issues
+2026-12-20 12:46:39,882 [    INFO] [19/52] sub-jf35892/sub-jf35892_ses-20100308_behavior+icephys.nwb: 3 issues
+2026-12-20 12:46:40,784 [    INFO] [20/52] sub-anm226692/sub-anm226692_ses-20140224_behavior+icephys+ogen.nwb: 4 issues
+2026-12-20 12:46:43,650 [    INFO] [21/52] sub-jf35892/sub-jf35892_ses-20100310_behavior+icephys.nwb: 3 issues
+2026-12-20 12:46:43,823 [    INFO] [22/52] sub-anm106213/sub-anm106213_ses-20100822_behavior+icephys.nwb: 3 issues
+2026-12-20 12:46:45,421 [    INFO] [23/52] sub-anm106213/sub-anm106213_ses-20101214_behavior+icephys.nwb: 3 issues
+2026-12-20 12:46:46,358 [    INFO] [24/52] sub-anm106213/sub-anm106213_ses-20101215_obj-1copi4i_behavior+icephys.nwb: 3 issues
+2026-12-20 12:46:48,060 [    INFO] [25/52] sub-anm106213/sub-anm106213_ses-20101215_obj-1ykz3wz_behavior+icephys.nwb: 3 issues
+2026-12-20 12:46:48,780 [    INFO] [26/52] sub-anm226695/sub-anm226695_ses-20140224_obj-1d0uka0_behavior+icephys+ogen.nwb: 4 issues
+2026-12-20 12:46:49,615 [    INFO] [27/52] sub-anm234231/sub-anm234231_ses-20140126_behavior+icephys+ogen.nwb: 4 issues
+2026-12-20 12:46:49,762 [    INFO] [28/52] sub-anm226695/sub-anm226695_ses-20140224_obj-y42tpg_behavior+icephys+ogen.nwb: 4 issues
+2026-12-20 12:46:51,648 [    INFO] [29/52] sub-anm234232/sub-anm234232_ses-20140108_behavior+icephys+ogen.nwb: 4 issues
+2026-12-20 12:46:52,369 [    INFO] [30/52] sub-anm226695/sub-anm226695_ses-20140225_behavior+icephys+ogen.nwb: 4 issues
+2026-12-20 12:46:53,514 [    INFO] [31/52] sub-jf42400/sub-jf42400_ses-20100615_behavior+icephys.nwb: 3 issues
+2026-12-20 12:46:54,263 [    INFO] [32/52] sub-jf42400/sub-jf42400_ses-20100613_behavior+icephys.nwb: 3 issues
+2026-12-20 12:46:56,960 [    INFO] [33/52] sub-jf42400/sub-jf42400_ses-20100612_behavior+icephys.nwb: 3 issues
+2026-12-20 12:46:58,448 [    INFO] [34/52] sub-anm266951/sub-anm266951_ses-20141201_obj-10p0o3z_behavior+icephys+ogen.nwb: 4 issues
+2026-12-20 12:46:58,532 [    INFO] [35/52] sub-anm134333/sub-anm134333_ses-20110601_behavior+icephys.nwb: 3 issues
+2026-12-20 12:46:58,884 [    INFO] [36/52] sub-anm134333/sub-anm134333_ses-20110606_behavior+icephys.nwb: 3 issues
+2026-12-20 12:46:59,536 [    INFO] [37/52] sub-anm266951/sub-anm266951_ses-20141201_obj-1i6vt6d_behavior+icephys+ogen.nwb: 4 issues
+2026-12-20 12:47:02,404 [    INFO] [38/52] sub-anm17702/sub-anm17702_ses-20100430_behavior+icephys.nwb: 3 issues
+2026-12-20 12:47:03,681 [    INFO] [39/52] sub-anm134333/sub-anm134333_ses-20110607_behavior+icephys.nwb: 3 issues
+2026-12-20 12:47:05,932 [    INFO] [40/52] sub-anm17702/sub-anm17702_ses-20100507_behavior+icephys.nwb: 3 issues
+2026-12-20 12:47:06,726 [    INFO] [41/52] sub-anm217330/sub-anm217330_ses-20131126_behavior+icephys+ogen.nwb: 4 issues
+2026-12-20 12:47:08,560 [    INFO] [42/52] sub-anm211295/sub-anm211295_ses-20131015_behavior+icephys+ogen.nwb: 4 issues
+2026-12-20 12:47:10,607 [    INFO] [43/52] sub-anm244024/sub-anm244024_ses-20141112_obj-1otlhm2_behavior+icephys+ogen.nwb: 4 issues
+2026-12-20 12:47:10,735 [    INFO] [44/52] sub-anm244024/sub-anm244024_ses-20141112_obj-jyoa6b_behavior+icephys+ogen.nwb: 4 issues
+2026-12-20 12:47:10,942 [    INFO] [45/52] sub-anm244024/sub-anm244024_ses-20141111_behavior+icephys+ogen.nwb: 4 issues
+2026-12-20 12:47:11,867 [    INFO] [46/52] sub-anm244025/sub-anm244025_ses-20141026_obj-1q7bmz0_behavior+icephys+ogen.nwb: 4 issues
+2026-12-20 12:47:12,838 [    INFO] [47/52] sub-anm244025/sub-anm244025_ses-20141026_obj-gspsia_behavior+icephys+ogen.nwb: 4 issues
+2026-12-20 12:47:13,788 [    INFO] [48/52] sub-anm244024/sub-anm244024_ses-20141112_obj-8tj80c_behavior+icephys+ogen.nwb: 4 issues
+2026-12-20 12:47:15,696 [    INFO] [49/52] sub-anm106211/sub-anm106211_ses-20100925_behavior+icephys.nwb: 3 issues
+2026-12-20 12:47:18,522 [    INFO] [50/52] sub-anm226694/sub-anm226694_ses-20140225_behavior+icephys+ogen.nwb: 4 issues
+2026-12-20 12:47:18,897 [    INFO] [51/52] sub-anm226694/sub-anm226694_ses-20140222_obj-cj20ns_behavior+icephys+ogen.nwb: 4 issues
+2026-12-20 12:47:20,913 [    INFO] [52/52] sub-anm226694/sub-anm226694_ses-20140222_obj-1noi7y3_behavior+icephys+ogen.nwb: 4 issues
+2026-12-20 12:47:22,210 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 238
+By severity:
+  ERROR: 104
+  WARNING: 82
+  INFO: 52
+By validator:
+  nwbinspector: 186
+  dandi: 52
+By standard:
+  N/A: 186
+  DANDI-LAYOUT: 52
+2026-12-20 12:47:22,211 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.20-12.46.00Z-4132.log
+2026-12-20 12:47:23,015 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.20-12.47.23Z-17128.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
